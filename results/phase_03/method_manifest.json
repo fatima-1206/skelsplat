@@ -1,0 +1,40 @@
+{
+  "method": "4-view pairwise robust hypotheses + Huber-IRLS geometric refinement",
+  "source_baseline": "Phase 2 real MeTRAbs, 199 matched frames",
+  "modified_component": "initial_guess/mpi_triang only",
+  "gt_uses": "evaluation and reporting only",
+  "noise_policy": "no synthetic perturbations",
+  "inlier_threshold_px": 12.0,
+  "huber_threshold_px": 8.0,
+  "max_nfev": 30,
+  "source_phase2_root": "/kaggle/working/skelsplat-state/runs/mpi_phase2_real_metrabs/prepared/real_metrabs/panoptic_mpi_real",
+  "baseline_mean_absolute_mpjpe_mm": 18.533322613065327,
+  "joint_indices": [
+    4,
+    23,
+    24,
+    25,
+    18,
+    19,
+    20,
+    3,
+    5,
+    6,
+    7,
+    14,
+    15,
+    16,
+    9,
+    10,
+    11,
+    12,
+    17
+  ],
+  "camera_order": [
+    "00_01",
+    "00_02",
+    "00_10",
+    "00_13"
+  ],
+  "iterations": 500
+}

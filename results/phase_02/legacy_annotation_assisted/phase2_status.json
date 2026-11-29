@@ -1,0 +1,16 @@
+{
+  "phase": "2",
+  "phase1_reproduction": "INCOMPLETE",
+  "dataset": "MPI-INF-3DHP S1/Seq1",
+  "input_type": "Ground truth 2D annotations (NOT MeTRAbs)",
+  "baseline_type": "Original SkelSplat optimizer with adapted DLT initialization",
+  "subset_target": 200,
+  "completed": 200,
+  "coverage_percent": 100.0,
+  "mean_absolute_raw": 0.264932,
+  "mean_relative_raw": 0.2667595,
+  "error_units": "UNVERIFIED: not MPJPE in mm",
+  "joint_mapping": "UNVERIFIED MPI19-to-COCO19 correspondence",
+  "publication_ready": false,
+  "generated_at_utc": "2026-11-23T13:48:27.528303+00:00"
+}

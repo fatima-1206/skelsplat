@@ -1,0 +1,23 @@
+{
+  "phase": "2_real_detector",
+  "dataset": "MPI-INF-3DHP S1/Seq1",
+  "sequence": "S1/Seq1",
+  "selected_frames": 200,
+  "eligible_four_view_frames": 199,
+  "completed_scenes": 199,
+  "complete": true,
+  "input_source": "MeTRAbs predictions inferred from actual RGB camera AVIs",
+  "joint_skeleton": "native MPI28, indices MPI19",
+  "units": "verified millimeters",
+  "mean_absolute_mpjpe_mm": 18.533322613065327,
+  "median_absolute_mpjpe_mm": 17.6993,
+  "original_panoptic_reproduction": "INCOMPLETE",
+  "qualification": "MPI S1/Seq1 subset cross-dataset baseline, not official paper reproduction",
+  "skelsplat_commit": "16ed180b99c47c565d27256370a8eb9a97f87ae6",
+  "limitations": [
+    "one S1/Seq1 sequence only",
+    "four cameras adapted from dataset",
+    "frame subset limited to 200 selected image/annotation samples",
+    "original Panoptic benchmark remains unreproduced"
+  ]
+}

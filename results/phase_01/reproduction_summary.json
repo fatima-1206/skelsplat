@@ -1,0 +1,30 @@
+{
+  "published_reference_mm": 20.9,
+  "our_measured_mean_mm": 17.111976332829162,
+  "our_mean_initial_mm": 18.488183550709795,
+  "completed": 290,
+  "per_sequence": [
+    {
+      "sequence": "171204_pose5",
+      "attempted": 150,
+      "valid": 146,
+      "completed": 146,
+      "initial_mean_mm": 18.32091576225262,
+      "final_mean_mm": 16.8383540214224
+    },
+    {
+      "sequence": "171204_pose6",
+      "attempted": 150,
+      "valid": 144,
+      "completed": 144,
+      "initial_mean_mm": 18.65777450289553,
+      "final_mean_mm": 17.389398954116572
+    }
+  ],
+  "subset_complete": true,
+  "optimizer_audit_passed": true,
+  "frame_selection": "uniform subset",
+  "exact_published_reproduction_verified": false,
+  "qualification": "Local COCO19 Panoptic reproduction attempt; exact authors detector checkpoint, selection and protocol not confirmed. Repository defaults may differ from paper settings.",
+  "commit": "16ed180b99c47c565d27256370a8eb9a97f87ae6"
+}

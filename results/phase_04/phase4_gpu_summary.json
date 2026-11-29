@@ -1,0 +1,38 @@
+[
+  {
+    "condition": "clean_skelsplat",
+    "n": 199,
+    "baseline_mean_mm": 18.533322613065327,
+    "candidate_mean_mm": 18.583420603015075,
+    "delta_mm": -0.05009798994974874,
+    "relative_improvement_pct": -0.27031305176995873,
+    "scenes_improved": 0,
+    "scenes_worsened": 1,
+    "bootstrap_ci_low_mm": -0.15029396984924623,
+    "bootstrap_ci_high_mm": 0.0
+  },
+  {
+    "condition": "gaussian_6px_skelsplat",
+    "n": 16,
+    "baseline_mean_mm": 27.88081875,
+    "candidate_mean_mm": 27.88081875,
+    "delta_mm": 0.0,
+    "relative_improvement_pct": 0.0,
+    "scenes_improved": 0,
+    "scenes_worsened": 0,
+    "bootstrap_ci_low_mm": 0.0,
+    "bootstrap_ci_high_mm": 0.0
+  },
+  {
+    "condition": "view_outlier_80px_skelsplat",
+    "n": 16,
+    "baseline_mean_mm": 47.07275,
+    "candidate_mean_mm": 23.16911875,
+    "delta_mm": 23.903631249999997,
+    "relative_improvement_pct": 50.780188644173116,
+    "scenes_improved": 16,
+    "scenes_worsened": 0,
+    "bootstrap_ci_low_mm": 18.45389796875,
+    "bootstrap_ci_high_mm": 30.074777968750002
+  }
+]

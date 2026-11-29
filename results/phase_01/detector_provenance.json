@@ -1,0 +1,30 @@
+{
+  "model_url": "https://bit.ly/metrabs_l",
+  "model_tree_sha256": "4fb0b34055d6520d2e270f9b4112cb2b25aa2525bd1a4615457fad8dadc3499c",
+  "joint_names": [
+    "neck",
+    "nose",
+    "pelv",
+    "lsho",
+    "lelb",
+    "lwri",
+    "lhip",
+    "lkne",
+    "lank",
+    "rsho",
+    "relb",
+    "rwri",
+    "rhip",
+    "rkne",
+    "rank",
+    "leye",
+    "lear",
+    "reye",
+    "rear"
+  ],
+  "num_aug": 5,
+  "tensorflow": "2.21.0",
+  "tensorflow_hub": "0.16.1",
+  "person_selection": "highest detector box score",
+  "frame_origin": 0
+}

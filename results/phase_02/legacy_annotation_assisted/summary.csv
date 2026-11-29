@@ -1,0 +1,2 @@
+phase,phase1_reproduction,dataset,input_type,baseline_type,subset_target,completed,coverage_percent,mean_absolute_raw,mean_relative_raw,error_units,joint_mapping,publication_ready,generated_at_utc
+2,INCOMPLETE,MPI-INF-3DHP S1/Seq1,Ground truth 2D annotations (NOT MeTRAbs),Original SkelSplat optimizer with adapted DLT initialization,200,200,100.0,0.264932,0.2667595,UNVERIFIED: not MPJPE in mm,UNVERIFIED MPI19-to-COCO19 correspondence,False,2026-11-23T13:48:27.528303+00:00

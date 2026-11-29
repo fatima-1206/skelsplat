@@ -1,0 +1,34 @@
+{
+  "baseline_mean_mpjpe_mm": 18.533322613065327,
+  "scenes": 199,
+  "camera_order": [
+    "00_01",
+    "00_02",
+    "00_10",
+    "00_13"
+  ],
+  "joint_indices": [
+    4,
+    23,
+    24,
+    25,
+    18,
+    19,
+    20,
+    3,
+    5,
+    6,
+    7,
+    14,
+    15,
+    16,
+    9,
+    10,
+    11,
+    12,
+    17
+  ],
+  "source_root": "/kaggle/working/skelsplat-state/runs/mpi_phase2_real_metrabs/prepared/real_metrabs/panoptic_mpi_real",
+  "gt_unit": "mm",
+  "baseline_dlt_initial_mpjpe_mean_mm": 18.5333259600529
+}

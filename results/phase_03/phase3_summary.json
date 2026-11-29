@@ -1,0 +1,23 @@
+{
+  "phase": "3_robust_initialization",
+  "matched_scenes": 199,
+  "planned_scenes": 199,
+  "complete": true,
+  "baseline_mean_mpjpe_mm": 18.533322613065327,
+  "robust_mean_mpjpe_mm": 18.549475376884423,
+  "mean_delta_mm": -0.016152763819095438,
+  "relative_error_reduction_percent": -0.08715525087610744,
+  "median_delta_mm": -0.2306999999999988,
+  "scenes_improved": 67,
+  "scenes_worsened": 132,
+  "bootstrap_95pct_ci_mean_delta_mm": [
+    -0.3171834798994974,
+    0.25851305276381886
+  ],
+  "scientific_caveats": [
+    "Robust triangulation is existing prior art; not automatically novel",
+    "MPI-INF-3DHP S1/Seq1 199-scene subset only",
+    "No ground truth used to choose geometric hypotheses",
+    "Not the published CMU Panoptic SkelSplat reproduction"
+  ]
+}

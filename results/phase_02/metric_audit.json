@@ -1,0 +1,28 @@
+{
+  "coordinate_units": "mm VERIFIED by annotation/calibration scale and reprojection",
+  "median_annotation_reprojection_px": 0.0021222673932788836,
+  "median_cam_world_disagreement_mm": 0.003411884025893385,
+  "median_body_extent_mm": 1746.9974533215636,
+  "joint_indices_MPI28": [
+    4,
+    23,
+    24,
+    25,
+    18,
+    19,
+    20,
+    3,
+    5,
+    6,
+    7,
+    14,
+    15,
+    16,
+    9,
+    10,
+    11,
+    12,
+    17
+  ],
+  "joint_semantics": "native MeTRAbs mpi_inf_3dhp_28 index order, MPI28 annotation index verification pending detector audit"
+}

@@ -1,0 +1,7 @@
+phase,repository_notebook,original_filename,code_cells,executed_code_cells,cells_with_outputs,status,sha256
+01,Baseline_reproduction_01.ipynb,notebook703dfd5000 (2).ipynb,10,10,10,Verified selected Panoptic subset; original Notebook 05,e8d6e407db96f52a23dc9af50fd24270abc55e69bdb3660f9ffa1cbadbbee6f4
+02,MPI_Dataset_testing_02.ipynb,skelsplat-phase2.ipynb,20,20,19,Executed real-MeTRAbs MPI development baseline,b97c1d96aef4d16c2ce17357f290c379e4eeb8651048673dfe4a8dbfc8dc0f2d
+03,Robust_Initialization_03.ipynb,notebook703dfd5000.ipynb,12,12,12,Executed robust initialization ablation,ae79e287cf37c153a36945007d4274fb601dca89b29a63da32cbefe846b2178f
+04,Failure_Analysis_and_Improvement_04.ipynb,notebook703dfd5000 (1).ipynb,14,14,14,Executed Phase 3ABC / Phase 4 experiments,23ce3bdb4d4eeb20b14b1511a07a92141ef82021bad914c204cbb82d7a45320e
+06,Independent_MPI_Robustness_06.ipynb,notebook703dfd5000 (2)(1).ipynb,10,9,9,Executed partially; 650 GPU runs; summary cell not run,96601548eb2d89eaed152ef7149af7eea6825e125211097191a01015ce20e642
+07,Live_Deployment_07.ipynb,Notebook_07_SkelSplat_Live_Demo_Kaggle.ipynb,11,0,0,Prepared; no saved Kaggle execution evidence supplied,1494f2154454b9c13e2748f0376d3b7d650466b851471f7fe6157881d0bd0f03

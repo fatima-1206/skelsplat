@@ -1,0 +1,16 @@
+# Dataset-derived recovery assets: keep out of Git
+/local_only/
+*.tar.gz
+*.npz
+*.npy
+*.mp4
+*.avi
+*.zip
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
